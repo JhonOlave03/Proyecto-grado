@@ -1,0 +1,133 @@
+archivo,total_etiquetas,repetidas,huerfanas,orden_incorrecto,pos_repetidas,pos_huerfanas
+files_proyects/etiquetado_manual\00001_lr.csv,81,0,0,True,,
+files_proyects/etiquetado_manual\00001_lr.csv,81,0,0,True,,
+files_proyects/etiquetado_manual\00002_lr.csv,58,0,0,True,,
+files_proyects/etiquetado_manual\00003_lr.csv,79,4,1,True,"653, 747, 834, 934",634.0
+files_proyects/etiquetado_manual\00004_lr.csv,95,9,3,True,"344, 427, 504, 584, 663, 743, 826, 901, 969","312, 561, 291"
+files_proyects/etiquetado_manual\00005_lr.csv,83,0,1,True,,356
+files_proyects/etiquetado_manual\00006_lr.csv,95,0,0,True,,
+files_proyects/etiquetado_manual\00007_lr.csv,71,0,0,True,,
+files_proyects/etiquetado_manual\00008_lr.csv,92,4,2,True,"839, 873, 921, 956","833, 870"
+files_proyects/etiquetado_manual\00009_lr.csv,79,0,0,True,,
+files_proyects/etiquetado_manual\00010_lr.csv,81,0,0,True,,
+files_proyects/etiquetado_manual\00011_lr.csv,81,11,1,True,"76, 160, 246, 343, 442, 523, 597, 680, 777, 884, 974",73
+files_proyects/etiquetado_manual\00012_lr.csv,60,8,2,True,"114, 239, 371, 492, 613, 748, 876, 994","8, 994"
+files_proyects/etiquetado_manual\00013_lr.csv,106,0,0,True,,
+files_proyects/etiquetado_manual\00014_lr.csv,95,0,0,True,,
+files_proyects/etiquetado_manual\00015_lr.csv,77,0,0,True,,
+files_proyects/etiquetado_manual\00016_lr.csv,107,0,0,True,,
+files_proyects/etiquetado_manual\00017_lr.csv,141,1,2,True,885,"795, 863"
+files_proyects/etiquetado_manual\00018_lr.csv,73,4,4,True,"446, 512, 556, 599","277, 512, 556, 599"
+files_proyects/etiquetado_manual\00019_lr.csv,73,0,0,True,,
+files_proyects/etiquetado_manual\00020_lr.csv,70,0,0,True,,
+files_proyects/etiquetado_manual\00021_lr.csv,89,0,0,True,,
+files_proyects/etiquetado_manual\00022_lr.csv,94,0,2,True,,"933, 952"
+files_proyects/etiquetado_manual\00023_lr.csv,63,0,0,True,,
+files_proyects/etiquetado_manual\00024_lr.csv,63,1,4,True,851,"537, 545, 846, 851"
+files_proyects/etiquetado_manual\00025_lr.csv,114,0,0,True,,
+files_proyects/etiquetado_manual\00026_lr.csv,98,10,1,True,"346, 413, 486, 555, 617, 689, 761, 826, 891, 962",278
+files_proyects/etiquetado_manual\00027_lr.csv,70,0,0,True,,
+files_proyects/etiquetado_manual\00028_lr.csv,102,0,1,True,,401
+files_proyects/etiquetado_manual\00029_lr.csv,122,1,2,True,963,"961, 953"
+files_proyects/etiquetado_manual\00030_lr.csv,80,0,0,True,,
+files_proyects/etiquetado_manual\00031_lr.csv,85,0,0,True,,
+files_proyects/etiquetado_manual\00032_lr.csv,115,17,4,True,"392, 450, 506, 565, 610, 622, 648, 680, 709, 741, 767, 802, 829, 865, 896, 928, 954","380, 361, 593, 610"
+files_proyects/etiquetado_manual\00033_lr.csv,96,0,0,True,,
+files_proyects/etiquetado_manual\00034_lr.csv,67,0,2,True,,"3, 994"
+files_proyects/etiquetado_manual\00035_lr.csv,98,0,0,True,,
+files_proyects/etiquetado_manual\00036_lr.csv,116,0,0,True,,
+files_proyects/etiquetado_manual\00037_lr.csv,70,0,0,True,,
+files_proyects/etiquetado_manual\00038_lr.csv,91,0,3,True,,"3, 992, 986"
+files_proyects/etiquetado_manual\00039_lr.csv,100,11,2,True,"306, 349, 416, 488, 547, 617, 685, 757, 826, 893, 963","278, 306"
+files_proyects/etiquetado_manual\00040_lr.csv,77,10,1,True,"69, 164, 257, 350, 443, 536, 628, 722, 817, 911",67
+files_proyects/etiquetado_manual\00041_lr.csv,84,0,0,True,,
+files_proyects/etiquetado_manual\00042_lr.csv,74,0,2,True,,"984, 961"
+files_proyects/etiquetado_manual\00043_lr.csv,101,0,0,True,,
+files_proyects/etiquetado_manual\00044_lr.csv,77,0,0,True,,
+files_proyects/etiquetado_manual\00045_lr.csv,112,0,1,True,,740
+files_proyects/etiquetado_manual\00046_lr.csv,100,0,0,True,,
+files_proyects/etiquetado_manual\00047_lr.csv,98,0,2,True,,"196, 217"
+files_proyects/etiquetado_manual\00048_lr.csv,100,11,4,True,"333, 371, 448, 519, 595, 659, 730, 796, 820, 869, 941","302, 333, 796, 820"
+files_proyects/etiquetado_manual\00049_lr.csv,111,0,0,True,,
+files_proyects/etiquetado_manual\00050_lr.csv,81,0,0,True,,
+files_proyects/etiquetado_manual\00051_lr.csv,86,0,0,True,,
+files_proyects/etiquetado_manual\00052_lr.csv,100,1,2,True,952,"939, 952"
+files_proyects/etiquetado_manual\00053_lr.csv,93,0,0,True,,
+files_proyects/etiquetado_manual\00054_lr.csv,109,0,0,True,,
+files_proyects/etiquetado_manual\00055_lr.csv,85,0,0,True,,
+files_proyects/etiquetado_manual\00056_lr.csv,111,10,2,True,"365, 421, 483, 547, 616, 688, 754, 829, 894, 968","346, 365"
+files_proyects/etiquetado_manual\00057_lr.csv,85,0,0,True,,
+files_proyects/etiquetado_manual\00058_lr.csv,98,0,0,True,,
+files_proyects/etiquetado_manual\00059_lr.csv,87,0,0,True,,
+files_proyects/etiquetado_manual\00060_lr.csv,61,13,6,True,"58, 161, 277, 387, 405, 493, 577, 615, 666, 759, 796, 874, 910","43, 58, 387, 405, 545, 577"
+files_proyects/etiquetado_manual\00061_lr.csv,87,0,0,True,,
+files_proyects/etiquetado_manual\00062_lr.csv,90,0,0,True,,
+files_proyects/etiquetado_manual\00063_lr.csv,79,0,0,True,,
+files_proyects/etiquetado_manual\00064_lr.csv,83,0,0,True,,
+files_proyects/etiquetado_manual\00065_lr.csv,92,0,1,True,,456
+files_proyects/etiquetado_manual\00066_lr.csv,88,8,4,True,"388, 468, 555, 645, 733, 818, 901, 981","830, 375, 388, 818"
+files_proyects/etiquetado_manual\00067_lr.csv,75,0,0,True,,
+files_proyects/etiquetado_manual\00068_lr.csv,95,0,0,True,,
+files_proyects/etiquetado_manual\00069_lr.csv,57,0,0,True,,
+files_proyects/etiquetado_manual\00070_lr.csv,90,0,0,True,,
+files_proyects/etiquetado_manual\00071_lr.csv,88,0,0,True,,
+files_proyects/etiquetado_manual\00072_lr.csv,74,5,1,True,"569, 646, 771, 874, 972",466
+files_proyects/etiquetado_manual\00073_lr.csv,75,0,0,True,,
+files_proyects/etiquetado_manual\00074_lr.csv,83,0,0,True,,
+files_proyects/etiquetado_manual\00075_lr.csv,63,0,0,True,,
+files_proyects/etiquetado_manual\00076_lr.csv,72,0,0,True,,
+files_proyects/etiquetado_manual\00077_lr.csv,83,7,2,True,"407, 496, 581, 667, 754, 841, 925","458, 318"
+files_proyects/etiquetado_manual\00078_lr.csv,57,0,0,True,,
+files_proyects/etiquetado_manual\00079_lr.csv,73,0,0,True,,
+files_proyects/etiquetado_manual\00080_lr.csv,104,0,0,True,,
+files_proyects/etiquetado_manual\00081_lr.csv,85,0,0,True,,
+files_proyects/etiquetado_manual\00082_lr.csv,77,0,0,True,,
+files_proyects/etiquetado_manual\00083_lr.csv,89,0,1,True,,4
+files_proyects/etiquetado_manual\00084_lr.csv,118,0,0,True,,
+files_proyects/etiquetado_manual\00085_lr.csv,73,0,0,True,,
+files_proyects/etiquetado_manual\00086_lr.csv,94,0,1,True,,992
+files_proyects/etiquetado_manual\00087_lr.csv,115,0,0,True,,
+files_proyects/etiquetado_manual\00088_lr.csv,82,0,0,True,,
+files_proyects/etiquetado_manual\00089_lr.csv,68,0,2,True,,"356, 380"
+files_proyects/etiquetado_manual\00090_lr.csv,88,0,4,True,,"2, 14, 262, 272"
+files_proyects/etiquetado_manual\00091_lr.csv,85,0,0,True,,
+files_proyects/etiquetado_manual\00092_lr.csv,74,0,0,True,,
+files_proyects/etiquetado_manual\00093_lr.csv,93,0,2,True,,"6, 21"
+files_proyects/etiquetado_manual\00094_lr.csv,94,0,0,True,,
+files_proyects/etiquetado_manual\00095_lr.csv,72,0,0,True,,
+files_proyects/etiquetado_manual\00096_lr.csv,87,0,3,True,,"896, 904, 993"
+files_proyects/etiquetado_manual\00097_lr.csv,71,0,2,True,,"516, 909"
+files_proyects/etiquetado_manual\00098_lr.csv,83,5,2,True,"509, 620, 724, 818, 925","351, 418"
+files_proyects/etiquetado_manual\00099_lr.csv,87,0,0,True,,
+files_proyects/etiquetado_manual\00100_lr.csv,77,0,0,True,,
+files_proyects/etiquetado_manual\00101_lr.csv,111,0,0,True,,
+files_proyects/etiquetado_manual\00102_lr.csv,101,0,0,True,,
+files_proyects/etiquetado_manual\00103_lr.csv,119,0,0,True,,
+files_proyects/etiquetado_manual\00104_lr.csv,75,0,0,True,,
+files_proyects/etiquetado_manual\00105_lr.csv,106,0,0,True,,
+files_proyects/etiquetado_manual\00106_lr.csv,65,5,3,True,"495, 601, 724, 847, 969","262, 483, 495"
+files_proyects/etiquetado_manual\00107_lr.csv,98,0,0,True,,
+files_proyects/etiquetado_manual\00108_lr.csv,140,12,1,True,"425, 477, 527, 579, 629, 679, 727, 773, 826, 874, 922, 969",422
+files_proyects/etiquetado_manual\00109_lr.csv,94,0,0,True,,
+files_proyects/etiquetado_manual\00110_lr.csv,80,0,0,True,,
+files_proyects/etiquetado_manual\00111_lr.csv,81,0,0,True,,
+files_proyects/etiquetado_manual\00112_lr.csv,87,21,6,True,"77, 138, 225, 293, 308, 365, 377, 397, 451, 483, 537, 567, 620, 648, 702, 728, 783, 809, 865, 893, 954","284, 293, 365, 377, 54, 77"
+files_proyects/etiquetado_manual\00113_lr.csv,109,0,0,True,,
+files_proyects/etiquetado_manual\00114_lr.csv,83,0,0,True,,
+files_proyects/etiquetado_manual\00115_lr.csv,84,0,0,True,,
+files_proyects/etiquetado_manual\00116_lr.csv,92,0,0,True,,
+files_proyects/etiquetado_manual\00117_lr.csv,101,3,1,True,"705, 849, 919",627
+files_proyects/etiquetado_manual\00118_lr.csv,74,0,0,True,,
+files_proyects/etiquetado_manual\00119_lr.csv,77,0,0,True,,
+files_proyects/etiquetado_manual\00120_lr.csv,73,0,0,True,,
+files_proyects/etiquetado_manual\00121_lr.csv,98,0,0,True,,
+files_proyects/etiquetado_manual\00122_lr.csv,71,4,2,True,"626, 701, 809, 920","605, 626"
+files_proyects/etiquetado_manual\00123_lr.csv,105,0,0,True,,
+files_proyects/etiquetado_manual\00124_lr.csv,80,0,0,True,,
+files_proyects/etiquetado_manual\00125_lr.csv,73,0,0,True,,
+files_proyects/etiquetado_manual\00126_lr.csv,81,8,2,True,"293, 366, 449, 552, 645, 739, 829, 916","272, 293"
+files_proyects/etiquetado_manual\00127_lr.csv,80,0,0,True,,
+files_proyects/etiquetado_manual\00128_lr.csv,108,0,0,True,,
+files_proyects/etiquetado_manual\00129_lr.csv,75,0,0,True,,
+files_proyects/etiquetado_manual\00130_lr.csv,81,0,2,True,,"898, 988"
+files_proyects/etiquetado_manual\00131_lr.csv,88,0,2,True,,"74, 693"
